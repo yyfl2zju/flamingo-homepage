@@ -4,7 +4,10 @@ A clean, customizable **academic homepage template** — React 19 + Vite 7.
 
 Profile, news, publications, experience, and projects, all driven by JSON config — no code changes needed.
 
-![Screenshot](demo.png)
+<p align="center">
+  <img src="demo.png" alt="Desktop" height="360" />
+  <img src="demo-phone.png" alt="Mobile" height="360" />
+</p>
 
 ## ✨ Features
 
