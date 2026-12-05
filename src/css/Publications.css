@@ -21,7 +21,7 @@
     border: 1px solid #f2f2f2;
     border-radius: 8px;
     background: #fff;
-    object-fit: contain;
+    object-fit: cover;
     object-position: center;
 }
 
