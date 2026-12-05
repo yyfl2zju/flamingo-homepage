@@ -1,4 +1,3 @@
-import { fileURLToPath } from 'node:url';
 import { basename } from 'node:path';
 import { readFile } from 'node:fs/promises';
 import sharp from 'sharp';
