@@ -1,5 +1,5 @@
 import { scholarProfileUrl as GOOGLE_SCHOLAR_PROFILE } from "../siteConfig";
-const CACHE_KEY = `anleeno:google-scholar-citations:v1:${GOOGLE_SCHOLAR_PROFILE || "disabled"}`;
+const CACHE_KEY = `flamingo:google-scholar-citations:v1:${GOOGLE_SCHOLAR_PROFILE || "disabled"}`;
 const CACHE_TTL_MS = 12 * 60 * 60 * 1000;
 
 function normalizeTitle(value = "") {

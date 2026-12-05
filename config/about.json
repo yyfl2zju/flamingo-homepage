@@ -2,21 +2,21 @@
   "paragraphs": [
     [
       { "text": "Hi, I'm " },
-      { "text": "Your Name", "strong": true },
+      { "text": "xxx", "strong": true },
       { "text": ", a researcher working on " },
-      { "text": "your research areas", "strong": true },
-      { "text": ". Replace this with a short introduction about who you are and what you work on." }
+      { "text": "xxx", "strong": true },
+      { "text": "." }
     ],
     [
       { "text": "I am advised by " },
-      { "text": "Prof. Advisor Name", "strong": true },
+      { "text": "xxx", "strong": true },
       { "text": " in the " },
-      { "text": "Lab Name", "strong": true },
-      { "text": " group at Your University. Replace this with your education, experience, and research interests." }
+      { "text": "xxx", "strong": true },
+      { "text": " group at xxx." }
     ]
   ],
   "quote": {
-    "text": "Replace this with your favorite quote.",
-    "author": "Author Name"
+    "text": "xxx",
+    "author": "xxx"
   }
 }

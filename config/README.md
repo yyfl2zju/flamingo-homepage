@@ -68,7 +68,7 @@ in `hero.json`. Remove that link to disable fetching; no source-code edit is nee
 ## Resume PDF preview
 
 Set `"preview": "pdf"` on a primary link in `hero.json` to open a custom PDF
-window. For example: `{ "label": "Resume", "asset": "assets/Anleeno-Xu-Resume-mini.pdf", "preview": "pdf" }`.
+window. For example: `{ "label": "Resume", "asset": "assets/CV.pdf", "preview": "pdf" }`.
 The viewer supports page navigation, zoom, text selection, and download.
 Remove `preview` to use the regular link behavior.
 

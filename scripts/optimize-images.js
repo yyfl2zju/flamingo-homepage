@@ -3,12 +3,7 @@ import { basename } from 'node:path';
 import { readFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
-const images = new Set([
-  'anleeno-home-profile.png',
-  'projects/ADAS.png',
-  'projects/doris.png',
-  'projects/mmsearch.png',
-].map(path => fileURLToPath(new URL(`../src/assets/${path}`, import.meta.url))));
+const images = new Set([]);
 
 // Keep original assets and config paths; serve optimized copies in production.
 export function optimizeImagesPlugin() {

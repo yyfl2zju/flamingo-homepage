@@ -1,19 +1,19 @@
 {
-  "name": "Your Name",
+  "name": "xxx",
   "profileImage": "assets/profile.png",
   "brandLogo": "assets/logo.png",
   "descriptions": [
     {
       "icon": "sparkles",
-      "text": "Research Area One"
+      "text": "xxx"
     },
     {
       "icon": "sliders",
-      "text": "Research Area Two"
+      "text": "xxx"
     },
     {
       "icon": "bot",
-      "text": "Research Area Three"
+      "text": "xxx"
     }
   ],
   "primaryLinks": [
@@ -24,19 +24,19 @@
     },
     {
       "label": "GitHub",
-      "url": "https://github.com/yourname"
+      "url": "https://xxx"
     }
   ],
   "socialLinks": [
     {
       "label": "Email",
       "icon": "email",
-      "url": "mailto:you@example.com"
+      "url": "mailto:xxx"
     },
     {
       "label": "GitHub",
       "icon": "github",
-      "url": "https://github.com/yourname"
+      "url": "https://xxx"
     }
   ]
 }

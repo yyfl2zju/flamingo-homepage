@@ -1,32 +1,44 @@
 [
   {
-    "id": "sample-paper-1",
-    "image": "assets/publications/sample-paper-1.png",
-    "title": "Your Paper Title: A Concise and Descriptive Title",
-    "abstract": "Replace this with the abstract of your paper.",
+    "id": "paper-1",
+    "image": "assets/photos/photo-1.jpg",
+    "title": "xxx",
+    "abstract": "xxx",
     "authors": [
-      { "text": "Your Name", "strong": true },
-      { "text": ", et al." }
+      { "text": "xxx", "strong": true }
     ],
-    "venue": "Conference / Journal",
+    "venue": "xxx",
     "venueType": "conference",
-    "tags": ["Tag 1", "Tag 2"],
-    "link": "https://arxiv.org",
-    "citation": "Your Name et al., “Your Paper Title,” Venue, Year."
+    "tags": ["xxx"],
+    "link": "https://xxx",
+    "citation": "xxx"
   },
   {
-    "id": "sample-paper-2",
-    "image": "assets/publications/sample-paper-2.png",
-    "title": "Another Paper Title",
-    "abstract": "Replace this with the abstract.",
+    "id": "paper-2",
+    "image": "assets/photos/photo-2.jpg",
+    "title": "xxx",
+    "abstract": "xxx",
     "authors": [
-      { "text": "Your Name", "strong": true },
-      { "text": ", et al." }
+      { "text": "xxx", "strong": true }
     ],
-    "venue": "Preprint",
+    "venue": "xxx",
+    "venueType": "journal",
+    "tags": ["xxx"],
+    "link": "https://xxx",
+    "citation": "xxx"
+  },
+  {
+    "id": "paper-3",
+    "image": "assets/photos/photo-3.jpg",
+    "title": "xxx",
+    "abstract": "xxx",
+    "authors": [
+      { "text": "xxx", "strong": true }
+    ],
+    "venue": "xxx",
     "venueType": "preprint",
-    "tags": ["Tag"],
-    "link": "https://arxiv.org",
-    "citation": "Your Name et al., “Another Paper Title,” Preprint, Year."
+    "tags": ["xxx"],
+    "link": "https://xxx",
+    "citation": "xxx"
   }
 ]

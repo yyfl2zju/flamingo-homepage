@@ -48,7 +48,7 @@ test("layout-specific fields and unknown keys are checked", () => {
   config["publication-previews.json"][id] = {
     template: "budget",
     takeaway: "t", intro: "i", headline: "h", method: "m",
-    figure: "assets/publications/cdsf.jpg", figureCaption: "c",
+    figure: "assets/photos/photo-1.jpg", figureCaption: "c",
     steps: [{ title: "s", text: "x" }],
     highlight: "hl", highlightLabel: "hll", highlightContext: "hc",
     resultTitle: "rt", resultNote: "rn",
@@ -70,7 +70,7 @@ test("fixed templates support minimal basic, narrative and legacy layout configs
 
   config["publication-previews.json"][id] = {
     template: "narrative", takeaway: "t", intro: "i", headline: "h", method: "m",
-    figure: "assets/publications/cdsf.jpg", figureCaption: "c",
+    figure: "assets/photos/photo-1.jpg", figureCaption: "c",
     steps: [{ title: "s", text: "x" }],
     blendFigureBackground: false, labels: { idea: "Research question" },
   };
@@ -80,7 +80,7 @@ test("fixed templates support minimal basic, narrative and legacy layout configs
 
   config["publication-previews.json"][id] = {
     layout: "narrative", takeaway: "t", intro: "i", headline: "h", method: "m",
-    figure: "assets/publications/cdsf.jpg", figureCaption: "c",
+    figure: "assets/photos/photo-1.jpg", figureCaption: "c",
     steps: [{ title: "s", text: "x" }],
   };
   assert.deepEqual(validateConfigs(config), []);

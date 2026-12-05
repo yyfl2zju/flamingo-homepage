@@ -1,18 +1,26 @@
 [
   {
-    "title": "Your Project",
-    "image": "assets/projects/sample-project-1.png",
-    "meta": "Category",
-    "text": "Describe your project here.",
+    "title": "xxx",
+    "image": "assets/photos/photo-4.jpg",
+    "meta": "xxx",
+    "text": "xxx",
     "action": "github",
-    "link": "https://github.com/yourname"
+    "link": "https://xxx"
   },
   {
-    "title": "Another Project",
-    "image": "assets/projects/sample-project-2.png",
-    "meta": "Category",
-    "text": "Describe this project.",
+    "title": "xxx",
+    "image": "assets/photos/photo-5.jpg",
+    "meta": "xxx",
+    "text": "xxx",
     "action": "demo",
-    "link": "https://example.com"
+    "link": "https://xxx"
+  },
+  {
+    "title": "xxx",
+    "image": "assets/photos/photo-6.jpg",
+    "meta": "xxx",
+    "text": "xxx",
+    "action": "github",
+    "link": "https://xxx"
   }
 ]
