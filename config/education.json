@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "items": [
+    {
+      "institution": "Your University",
+      "degree": "M.S. in Your Field",
+      "period": "202X — 202X",
+      "location": "City, Country"
+    }
+  ]
+}

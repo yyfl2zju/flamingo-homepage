@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sample-paper-1",
+    "image": "assets/publications/sample-paper-1.png",
+    "title": "Your Paper Title: A Concise and Descriptive Title",
+    "abstract": "Replace this with the abstract of your paper.",
+    "authors": [
+      { "text": "Your Name", "strong": true },
+      { "text": ", et al." }
+    ],
+    "venue": "Conference / Journal",
+    "venueType": "conference",
+    "tags": ["Tag 1", "Tag 2"],
+    "link": "https://arxiv.org",
+    "citation": "Your Name et al., “Your Paper Title,” Venue, Year."
+  },
+  {
+    "id": "sample-paper-2",
+    "image": "assets/publications/sample-paper-2.png",
+    "title": "Another Paper Title",
+    "abstract": "Replace this with the abstract.",
+    "authors": [
+      { "text": "Your Name", "strong": true },
+      { "text": ", et al." }
+    ],
+    "venue": "Preprint",
+    "venueType": "preprint",
+    "tags": ["Tag"],
+    "link": "https://arxiv.org",
+    "citation": "Your Name et al., “Another Paper Title,” Preprint, Year."
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "organization": "Your University / Company",
+    "logo": "assets/org.png",
+    "period": "2023 — Present",
+    "location": "City, Country",
+    "role": "Your Role",
+    "details": [
+      {
+        "label": "Highlight:",
+        "text": "Describe a key responsibility or achievement."
+      },
+      {
+        "label": "Project:",
+        "text": "Describe a project you worked on."
+      }
+    ]
+  }
+]

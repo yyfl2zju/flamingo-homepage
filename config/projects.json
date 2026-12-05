@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Your Project",
+    "image": "assets/projects/sample-project-1.png",
+    "meta": "Category",
+    "text": "Describe your project here.",
+    "action": "github",
+    "link": "https://github.com/yourname"
+  },
+  {
+    "title": "Another Project",
+    "image": "assets/projects/sample-project-2.png",
+    "meta": "Category",
+    "text": "Describe this project.",
+    "action": "demo",
+    "link": "https://example.com"
+  }
+]

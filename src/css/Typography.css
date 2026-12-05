@@ -1,0 +1,10 @@
+strong{
+    color: var(--theme-text-color);
+}
+.card-title{
+    color: var(--theme-text-color);
+    font-weight: 600;
+    font-size: 1.5rem;
+    font-family: 'Newsreader Variable', Georgia, serif;
+    letter-spacing: -0.01em;
+}

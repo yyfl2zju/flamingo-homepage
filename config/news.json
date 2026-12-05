@@ -1,0 +1,10 @@
+[
+  {
+    "date": "2025.01",
+    "segments": [
+      { "text": "Add your latest news here, e.g. " },
+      { "text": "a new paper", "strong": true },
+      { "text": " or a new position." }
+    ]
+  }
+]
