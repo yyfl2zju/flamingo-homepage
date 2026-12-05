@@ -1,19 +1,19 @@
 {
-  "name": "xxx",
+  "name": "xx",
   "profileImage": "assets/profile.png",
   "brandLogo": "assets/logo.png",
   "descriptions": [
     {
       "icon": "sparkles",
-      "text": "xxx"
+      "text": "Multimodal Large Language Models"
     },
     {
       "icon": "sliders",
-      "text": "xxx"
+      "text": "Post-training · SFT & RL"
     },
     {
       "icon": "bot",
-      "text": "xxx"
+      "text": "GUI Agents"
     }
   ],
   "primaryLinks": [
@@ -24,19 +24,19 @@
     },
     {
       "label": "GitHub",
-      "url": "https://xxx"
+      "url": "https://github.com/xx"
     }
   ],
   "socialLinks": [
     {
       "label": "Email",
       "icon": "email",
-      "url": "mailto:xxx"
+      "url": "mailto:xx@example.com"
     },
     {
       "label": "GitHub",
       "icon": "github",
-      "url": "https://xxx"
+      "url": "https://github.com/xx"
     }
   ]
 }

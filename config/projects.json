@@ -1,26 +1,26 @@
 [
   {
-    "title": "xxx",
+    "title": "GUI Agent Framework",
     "image": "assets/photos/photo-4.jpg",
-    "meta": "xxx",
-    "text": "xxx",
+    "meta": "Agents",
+    "text": "A framework for building GUI agents with a multimodal LLM, a hierarchical planner, and a tool-use module.",
     "action": "github",
-    "link": "https://xxx"
+    "link": "https://github.com/xx"
   },
   {
-    "title": "xxx",
+    "title": "Multimodal Post-training Toolkit",
     "image": "assets/photos/photo-5.jpg",
-    "meta": "xxx",
-    "text": "xxx",
+    "meta": "MLLM",
+    "text": "A toolkit for SFT and RLHF of multimodal large language models.",
     "action": "demo",
-    "link": "https://xxx"
+    "link": "https://example.com"
   },
   {
-    "title": "xxx",
+    "title": "Cultural Heritage Document Intelligence",
     "image": "assets/photos/photo-6.jpg",
-    "meta": "xxx",
-    "text": "xxx",
+    "meta": "Document AI",
+    "text": "A benchmark and pipeline for extracting structured information from historical documents.",
     "action": "github",
-    "link": "https://xxx"
+    "link": "https://github.com/xx"
   }
 ]

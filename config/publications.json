@@ -2,43 +2,46 @@
   {
     "id": "paper-1",
     "image": "assets/photos/photo-1.jpg",
-    "title": "xxx",
-    "abstract": "xxx",
+    "title": "Towards Reliable GUI Agents: Grounding, Planning, and Tool Use in Multimodal LLMs",
+    "abstract": "GUI agents need to jointly ground visual elements, plan multi-step actions, and invoke external tools. We propose a framework that pairs a multimodal LLM with a hierarchical planner and a tool-use module, improving success rate and robustness across GUI navigation benchmarks.",
     "authors": [
-      { "text": "xxx", "strong": true }
+      { "text": "xx", "strong": true },
+      { "text": ", et al." }
     ],
-    "venue": "xxx",
+    "venue": "NeurIPS",
     "venueType": "conference",
-    "tags": ["xxx"],
-    "link": "https://xxx",
-    "citation": "xxx"
+    "tags": ["GUI Agents", "MLLM", "Planning"],
+    "link": "https://arxiv.org/abs/xx",
+    "citation": "xx et al., “Towards Reliable GUI Agents: Grounding, Planning, and Tool Use in Multimodal LLMs,” NeurIPS, 2025."
   },
   {
     "id": "paper-2",
     "image": "assets/photos/photo-2.jpg",
-    "title": "xxx",
-    "abstract": "xxx",
+    "title": "Aligning Multimodal LLMs with Human Feedback: A Post-training Perspective",
+    "abstract": "We survey post-training techniques for multimodal LLMs, focusing on supervised fine-tuning and reinforcement learning from human feedback, and discuss how these methods improve alignment, instruction following, and safety.",
     "authors": [
-      { "text": "xxx", "strong": true }
+      { "text": "xx", "strong": true },
+      { "text": ", et al." }
     ],
-    "venue": "xxx",
-    "venueType": "journal",
-    "tags": ["xxx"],
-    "link": "https://xxx",
-    "citation": "xxx"
+    "venue": "Preprint",
+    "venueType": "preprint",
+    "tags": ["Post-training", "RLHF", "Alignment"],
+    "link": "https://arxiv.org/abs/xx",
+    "citation": "xx et al., “Aligning Multimodal LLMs with Human Feedback: A Post-training Perspective,” arXiv preprint, 2025."
   },
   {
     "id": "paper-3",
     "image": "assets/photos/photo-3.jpg",
-    "title": "xxx",
-    "abstract": "xxx",
+    "title": "Document Intelligence for Cultural Heritage: A Multimodal Benchmark",
+    "abstract": "We introduce a benchmark for extracting structured information from historical documents, combining layout analysis, OCR, and multimodal reasoning, and evaluate it on a collection of cultural-heritage publications.",
     "authors": [
-      { "text": "xxx", "strong": true }
+      { "text": "xx", "strong": true },
+      { "text": ", et al." }
     ],
-    "venue": "xxx",
-    "venueType": "preprint",
-    "tags": ["xxx"],
-    "link": "https://xxx",
-    "citation": "xxx"
+    "venue": "ACL",
+    "venueType": "conference",
+    "tags": ["Document Intelligence", "Cultural Heritage", "Benchmark"],
+    "link": "https://arxiv.org/abs/xx",
+    "citation": "xx et al., “Document Intelligence for Cultural Heritage: A Multimodal Benchmark,” ACL, 2025."
   }
 ]

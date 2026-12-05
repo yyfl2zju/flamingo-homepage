@@ -2,21 +2,21 @@
   "paragraphs": [
     [
       { "text": "Hi, I'm " },
-      { "text": "xxx", "strong": true },
-      { "text": ", a researcher working on " },
-      { "text": "xxx", "strong": true },
-      { "text": "." }
+      { "text": "xx", "strong": true },
+      { "text": ", a graduate student working on " },
+      { "text": "multimodal large language models (MLLMs), post-training, and GUI agents", "strong": true },
+      { "text": ". My research focuses on helping large models perceive, reason, and act across vision and language — from supervised fine-tuning and reinforcement learning to building agents that can understand and operate graphical user interfaces. I care about making these models more reliable, efficient, and aligned with human intent." }
     ],
     [
       { "text": "I am advised by " },
-      { "text": "xxx", "strong": true },
+      { "text": "Prof. xx", "strong": true },
       { "text": " in the " },
-      { "text": "xxx", "strong": true },
-      { "text": " group at xxx." }
+      { "text": "xx", "strong": true },
+      { "text": " group at xx University. I received my B.S. in Computer Science, where my research focused on document intelligence and digital humanities, using AI to empower cultural heritage preservation." }
     ]
   ],
   "quote": {
-    "text": "xxx",
-    "author": "xxx"
+    "text": "The desire of his soul is the prophecy of his fate.",
+    "author": "Oliver Wendell Holmes Jr."
   }
 }

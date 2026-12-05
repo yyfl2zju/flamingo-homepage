@@ -1,18 +1,18 @@
 [
   {
-    "organization": "xxx",
+    "organization": "xx University",
     "logo": "assets/org.png",
-    "period": "20xx — Present",
-    "location": "xxx",
-    "role": "xxx",
+    "period": "2024 — Present",
+    "location": "xx",
+    "role": "Graduate Student Researcher",
     "details": [
       {
-        "label": "xxx:",
-        "text": "xxx"
+        "label": "Research:",
+        "text": "Working on multimodal large language models, post-training, and GUI agents."
       },
       {
-        "label": "xxx:",
-        "text": "xxx"
+        "label": "Project:",
+        "text": "Built a benchmark for document intelligence in cultural heritage."
       }
     ]
   }
