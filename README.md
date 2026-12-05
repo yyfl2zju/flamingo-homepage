@@ -1,6 +1,6 @@
 # 🦩 Flamingo Homepage
 
-A clean, customizable **academic homepage template** — React 19 + Vite 7.
+A clean, elegant **academic homepage template** — React 19 + Vite 7.
 
 Profile, news, publications, experience, and projects, all driven by JSON config — no code changes needed.
 
